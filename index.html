@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Coding Portfolio</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f4f6f9;
+      color: #333;
+    }
+
+    /* Top Bar */
+    nav {
+      background-color: #1e293b;
+      color: white;
+      padding: 15px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    nav .brand {
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: #93c5fd;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    /* Teacher Profile */
+    .profile-banner {
+      background-color: #1d4ed8;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    .profile-pic {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top;
+      border: 4px solid white;
+      margin-bottom: 15px;
+    }
+
+    .profile-banner h1 {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .profile-banner p {
+      max-width: 600px;
+      margin: 0 auto 20px auto;
+      font-size: 15px;
+      line-height: 1.6;
+      opacity: 0.95;
+    }
+
+    /* Main Body */
+    .container {
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 0 20px;
+      text-align: center;
+    }
+
+    .container h2 {
+      font-size: 26px;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      color: #64748b;
+      margin-bottom: 30px;
+    }
+
+    /* Project Card */
+    .cards {
+      display: flex;
+      gap: 24px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      width: 390px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+      text-align: left;
+    }
+
+    .card img {
+      width: 100%;
+      height: 210px;
+      object-fit: contain;
+      background-color: #f8fafc;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 10px;
+    }
+
+    .card-body {
+      padding: 22px;
+    }
+
+    .tag {
+      display: inline-block;
+      background-color: #dbeafe;
+      color: #1d4ed8;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 4px 10px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+    }
+
+    .card-body h3 {
+      margin-bottom: 8px;
+      font-size: 20px;
+    }
+
+    .card-body p {
+      font-size: 14px;
+      color: #475569;
+      line-height: 1.5;
+      margin-bottom: 16px;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    button, .btn-link {
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      padding: 9px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: bold;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    button:hover, .btn-link:hover {
+      background-color: #1e40af;
+    }
+
+    .btn-secondary {
+      background-color: #e2e8f0;
+      color: #1e293b;
+    }
+
+    .btn-secondary:hover {
+      background-color: #cbd5e1;
+    }
+
+    .detail-box {
+      margin-top: 12px;
+      font-size: 13px;
+      color: #1e40af;
+      background-color: #eff6ff;
+      padding: 10px;
+      border-radius: 6px;
+      display: none;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      margin-top: 40px;
+      background-color: #1e293b;
+      color: #cbd5e1;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <nav>
+    <div class="brand">Coding Teacher Portfolio</div>
+    <a href="https://github.com" target="_blank">My GitHub Profile ↗</a>
+  </nav>
+
+  <!-- Teacher Profile Banner -->
+  <header class="profile-banner">
+    <img src="photo_nicolaas.jpeg" alt="Teacher Profile Photo" class="profile-pic" />
+    <h1>Hi there! Welcome to My Portfolio 👋</h1>
+    <p>
+      I'm a fresh Bioinformatics graduate from i3L University who loves using code to solve fun puzzles in science and everyday life! Now, I'm excited to share that curiosity with young learners by turning coding into simple, step-by-step projects anyone can build.
+    </p>
+    <button onclick="sayHello()" style="background-color: white; color: #1d4ed8;">Click for a Fun Fact!</button>
+    <p id="greeting-msg" style="margin-top: 12px; font-weight: bold;"></p>
+  </header>
+
+  <!-- Projects Showcase -->
+  <main class="container">
+    <h2>My Featured Project</h2>
+    <p class="subtitle">A beginner-friendly project I built to practice and teach core programming concepts.</p>
+
+    <div class="cards">
+      <!-- Project Card: Python Rupiah Discount Calculator -->
+      <div class="card">
+        <img src="screenshot.png" alt="Rupiah Discount Calculator App" />
+        <div class="card-body">
+          <span class="tag">Python • Tkinter</span>
+          <h3>Rupiah Discount Calculator</h3>
+          <p>A clean desktop and terminal app that calculates discounts in Indonesian Rupiah (Rp) with input validation and dot thousand-separator formatting.</p>
+          <div class="btn-group">
+            <a href="https://github.com" target="_blank" class="btn-link">View on GitHub</a>
+            <button class="btn-secondary" onclick="toggleDetail('detail-1')">What Kids Learn</button>
+          </div>
+          <div class="detail-box" id="detail-1">
+            Teaches Python functions, percentage math, error handling (try/except), and building simple clickable GUI windows.
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    Built with HTML, CSS & JavaScript
+  </footer>
+
+  <!-- Simple JavaScript Interactivity -->
+  <script>
+    function sayHello() {
+      const msg = document.getElementById("greeting-msg");
+      if (msg.textContent === "") {
+        msg.textContent = "🧬 Fun fact: In Bioinformatics, we use Python to read DNA sequences—just like reading secret computer code!";
+      } else {
+        msg.textContent = "";
+      }
+    }
+
+    function toggleDetail(id) {
+      const box = document.getElementById(id);
+      box.style.display = (box.style.display === "block") ? "none" : "block";
+    }
+  </script>
+
+</body>
+</html>
