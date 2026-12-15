@@ -4,7 +4,7 @@ A simple, beginner-friendly personal website built with HTML, CSS, and JavaScrip
 
 ## Live Demo
 You can view the live website directly in your browser here:
-👉 **[View Live Website](https://github.io)**
+👉 **[View Live Website](https://Nicolaas2415.github.io/Portfolio-Website)**
 
 ## What's Inside
 * **Simple Layout:** Uses clear HTML structure so the page is easy to read, understand, and explain to beginners.
